@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Кадетский военный корпус имени А. В. Суворова — Санкт-Петербург</title>
+<style>
+  :root{
+    --dark:#1c2733; --accent:#b5301f; --gold:#c9a24b; --light:#f5f2ec; --grey:#6b7683;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Georgia,'Times New Roman',serif;color:var(--dark);background:var(--light);line-height:1.6}
+  h1,h2,h3{font-family:'Palatino Linotype',Georgia,serif}
+  h2{font-size:2rem;margin-bottom:1.2rem;position:relative;padding-bottom:.5rem}
+  h2::after{content:'';position:absolute;left:0;bottom:0;width:70px;height:3px;background:var(--gold)}
+  section{max-width:1100px;margin:0 auto;padding:4rem 1.5rem}
+  header{background:var(--dark);color:#fff;position:sticky;top:0;z-index:10}
+  .nav{max-width:1100px;margin:0 auto;padding:.9rem 1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.6rem}
+  .nav .brand{font-size:1.05rem;letter-spacing:.05em;color:var(--gold)}
+  .nav a{color:#e8e4dc;text-decoration:none;margin-left:1.2rem;font-size:.92rem;font-family:Arial,sans-serif}
+  .nav a:hover{color:var(--gold)}
+  .hero{background:linear-gradient(rgba(20,28,36,.82),rgba(20,28,36,.82)),url('https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Suvorov_on_horseback.jpg/1200px-Suvorov_on_horseback.jpg') center/cover no-repeat;color:#fff;text-align:center;padding:7rem 1.5rem 6rem}
+  .hero h1{font-size:clamp(1.8rem,4.5vw,3.2rem);max-width:900px;margin:0 auto .8rem}
+  .hero p{max-width:680px;margin:0 auto 2rem;font-size:1.1rem;color:#e8e4dc}
+  .btn{display:inline-block;background:var(--accent);color:#fff;padding:.9rem 2.2rem;border-radius:4px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;letter-spacing:.03em;transition:.2s}
+  .btn:hover{background:#8f2417}
+  .btn.outline{background:transparent;border:2px solid var(--gold);color:var(--gold);margin-left:.8rem}
+  .btn.outline:hover{background:var(--gold);color:var(--dark)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+  .card{background:#fff;border-top:3px solid var(--gold);padding:1.8rem;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+  .card h3{margin-bottom:.6rem;font-size:1.15rem}
+  .portrait{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2.5rem;align-items:center}
+  .portrait img{width:100%;max-width:380px;border:8px solid #fff;box-shadow:0 4px 18px rgba(0,0,0,.15)}
+  blockquote{font-style:italic;color:var(--grey);border-left:3px solid var(--gold);padding:.4rem 0 .4rem 1.2rem;margin:1.4rem 0}
+  .timeline{border-left:2px solid var(--gold);margin-left:.5rem;padding-left:1.6rem}
+  .timeline div{margin-bottom:1.4rem;position:relative}
+  .timeline div::before{content:'';position:absolute;left:-2.05rem;top:.4rem;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+  .timeline strong{color:var(--accent)}
+  .steps{counter-reset:step}
+  .steps li{list-style:none;counter-increment:step;margin-bottom:1.2rem;padding-left:3.4rem;position:relative}
+  .steps li::before{content:counter(step);position:absolute;left:0;top:.1rem;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--dark);color:var(--gold);display:flex;align-items:center;justify-content:center;font-weight:bold;font-family:Arial}
+  table{width:100%;border-collapse:collapse;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+  th,td{padding:.8rem 1rem;border-bottom:1px solid #e5e0d6;text-align:left;font-size:.95rem}
+  th{background:var(--dark);color:var(--gold);font-family:Arial,sans-serif}
+  .cta{background:var(--dark);color:#fff;text-align:center}
+  .cta h2{color:#fff}.cta h2::after{left:50%;transform:translateX(-50%)}
+  .cta p{color:#c8cfd8;max-width:640px;margin:0 auto 1.6rem}
+  footer{background:#141c24;color:#8a93a0;text-align:center;padding:1.6rem;font-size:.85rem;font-family:Arial,sans-serif}
+  footer b{color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <div class="brand">КВК имени А. В. Суворова</div>
+    <div>
+      <a href="#about">О корпусе</a>
+      <a href="#hero-page">Покровитель</a>
+      <a href="#history">История</a>
+      <a href="#programs">Программы</a>
+      <a href="#admission">Поступление</a>
+      <a href="#contacts">Контакты</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Кадетский военный корпус<br>имени А. В. Суворова</h1>
+  <p>Санкт-Петербург. Среднее общее образование, воинское воспитание и подготовка к поступлению в военные вузы — с 7 по 11 класс.</p>
+  <a class="btn" href="#admission">Подать документы</a>
+  <a class="btn outline" href="#about">О корпусе</a>
+</section>
+
+<section id="about">
+  <h2>О корпусе</h2>
+  <div class="grid">
+    <div class="card"><h3>Образование</h3><p>Полная общеобразовательная программа с профильными классами: физико-математическим, гуманитарным и базовым.</p></div>
+    <div class="card"><h3>Военная подготовка</h3><p>Строевая, огневая, тактическая и военно-инженерная подготовка, топография, история военного искусства.</p></div>
+    <div class="card"><h3>Дисциплина и уклад</h3><p>Полное интернатное обеспечение: проживание, пятиразовое питание, форма, спортивные залы и бассейн.</p></div>
+    <div class="card"><h3>Цель выпускника</h3><p>Готовность к поступлению в военные вузы Минобороны России и осознанный выбор служения Отечеству.</p></div>
+  </div>
+</section>
+
+<section id="hero-page" style="background:#fff">
+  <h2>Покровитель корпуса — Александр Васильевич Суворов</h2>
+  <div class="portrait">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Suvorov_by_Schmidt.jpg/500px-Suvorov_by_Schmidt.jpg" alt="Портрет А. В. Суворова">
+    <div>
+      <p><b>Александр Васильевич Суворов (1730–1800)</b> — генералиссимус, граф Рымникский, князь Италийский, один из величайших полководцев в истории России. Не проиграл ни одного сражения, участвовал более чем в 60 битвах.</p>
+      <p>Суворов — автор знаменитой «Науки побеждать» и создатель оригинальной системы воспитания солдата: всестороннее развитие, телесная закалка, дисциплина без муштры, любовь к службе. Его девиз «Дисциплина — мать победы» и сегодня лежит в основе воспитания кадет.</p>
+      <p>Имя Суворова носят суворовские военные училища по всей стране — и наш корпус продолжает эту традицию в Санкт-Петербурге.</p>
+      <blockquote>«Тяжело в учении — легко в походе».</blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="history">
+  <h2>История в датах</h2>
+  <div class="timeline">
+    <div><strong>1730</strong> — родился Александр Васильевич Суворов; детство и юность проведены в Петербуржских выучках воинского ремесла.</div>
+    <div><strong>1789</strong> — победа при Рымнике, за которую Суворов получает графский титул.</div>
+    <div><strong>1799</strong> — легендарный Швейцарский поход через Альпы; пожалован чин генералиссимуса.</div>
+    <div><strong>Наше время</strong> — корпус открыт в Санкт-Петербурге как преемник суворовской традиции подготовки юношей к военной службе.</div>
+  </div>
+</section>
+
+<section id="programs" style="background:#fff">
+  <h2>Программы подготовки</h2>
+  <table>
+    <tr><th>Направление</th><th>Содержание</th><th>Для кого</th></tr>
+    <tr><td>Физико-математическое</td><td>Углублённые математика, физика, информатика, инженерное дело</td><td>Будущие инженеры и офицеры технических войск</td></tr>
+    <tr><td>Гуманитарное</td><td>История, обществознание, английский язык, литература</td><td>Будущие военно-политические и юридические специальности</td></tr>
+    <tr><td>Базовое</td><td>Общеобразовательная программа + военная подготовка</td><td>Кадеты, выбирающие профиль</td></tr>
+  </table>
+</section>
+
+<section id="admission">
+  <h2>Как поступить</h2>
+  <ol class="steps">
+    <li><b>Заявление и документы.</b> Собираем пакет: заявление от родителей (законных представителей), свидетельство о рождении или паспорт, медзаключение, характеристика из школы, личное дело.</li>
+    <li><b>Профотбор и медкомиссия.</b> Прохождение военно-врачебной комиссии и профессионального психологического отбора.</li>
+    <li><b>Вступительные испытания.</b> Проверка уровня знаний по русскому языку, математике и физкультурным нормативам.</li>
+    <li><b>Конкурсное зачисление.</b> Итоговый балл складывается из оценок за испытания и достижений. Зачисленные прибывают на сбор в начале августа.</li>
+  </ol>
+</section>
+
+<section class="cta" id="contacts">
+  <h2>Контакты</h2>
+  <p>Санкт-Петербург, Петергоф, ул. Суворовская, д. 1С<br>Телефон приёмной комиссии: +7 (812) 450-80-02<br>Электронная почта: priem@suvcadet.ru</p>
+  <a class="btn" href="mailto:priem@suvcadet.ru">Написать нам</a>
+</section>
+
+<footer>
+  <b>Кадетский военный корпус имени А. В. Суворова</b><br>© 2026. Все права защищены.
+</footer>
+
+</body>
+</html>
